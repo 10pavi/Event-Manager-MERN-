@@ -2,7 +2,7 @@
 import { Fragment, useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const API_URL = "http://localhost:5000/api/events";
+const API_URL = "https://event-manager-mern-vcw4.onrender.com/api/events";
 
 const emptyForm = {
   title: "",
@@ -585,17 +585,7 @@ function AdminDashboard() {
                 />
               </div>
 
-              <div className="form-group admin-full-width">
-                <label htmlFor="image">Image URL (optional)</label>
-                <input
-                  id="image"
-                  name="image"
-                  type="url"
-                  value={formData.image}
-                  onChange={handleChange}
-                  placeholder="https://..."
-                />
-              </div>
+              
 
               <div className="form-group admin-full-width">
                 <label htmlFor="description">Description</label>

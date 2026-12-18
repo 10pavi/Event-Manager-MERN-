@@ -20,7 +20,7 @@ function EventDetails() {
         setError("");
 
         const response = await fetch(
-          `http://localhost:5000/api/events/${id}`
+          `https://event-manager-mern-vcw4.onrender.com/api/events/${id}`
         );
 
         const data = await response.json();
@@ -63,7 +63,7 @@ function EventDetails() {
       setMessage("");
 
       const response = await fetch(
-        `http://localhost:5000/api/events/${id}/register`,
+        `https://event-manager-mern-vcw4.onrender.com/api/events/${id}/register`,
         {
           method: "POST",
           headers: {

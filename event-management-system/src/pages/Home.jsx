@@ -20,8 +20,8 @@ function Home() {
         // Fetch events and homepage statistics together
         const [eventsResponse, statsResponse] =
           await Promise.all([
-            fetch("http://localhost:5000/api/events"),
-            fetch("http://localhost:5000/api/events/stats"),
+            fetch("https://event-manager-mern-vcw4.onrender.com/api/events"),
+            fetch("https://event-manager-mern-vcw4.onrender.com/api/events/stats"),
           ]);
 
         const eventsData = await eventsResponse.json();

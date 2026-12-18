@@ -26,7 +26,7 @@ function MyEvents() {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/events/my/registrations",
+        "https://event-manager-mern-vcw4.onrender.com/api/events/my/registrations",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -98,7 +98,7 @@ function MyEvents() {
       setError("");
 
       const response = await fetch(
-        `http://localhost:5000/api/events/${eventId}/register`,
+        `https://event-manager-mern-vcw4.onrender.com/api/events/${eventId}/register`,
         {
           method: "DELETE",
           headers: {
